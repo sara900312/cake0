@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <!-- Background -->
+  <rect width="180" height="180" fill="#EC4899" rx="40"/>
+  
+  <!-- Beauty icon - cosmetic bottle -->
+  <g transform="translate(45, 35)">
+    <!-- Bottle body -->
+    <rect x="20" y="30" width="50" height="70" rx="5" fill="white" stroke="white" stroke-width="2"/>
+    <!-- Bottle cap -->
+    <rect x="35" y="15" width="20" height="15" rx="2" fill="white" stroke="white" stroke-width="2"/>
+    <!-- Shine effect -->
+    <circle cx="65" cy="50" r="12" fill="white" opacity="0.3"/>
+  </g>
+</svg>
